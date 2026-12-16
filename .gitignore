@@ -1,0 +1,4 @@
+build/
+bot
+.gdb_history
+compile_commands.json
